@@ -67,3 +67,7 @@ npm run test:e2e -- --debug
 ```sh
 npm run lint
 ```
+"# projet_PharmaLiv" 
+"# projet_PharmaLiv" 
+"# projet_PharmaLiv" 
+"# projet_PharmaLiv" 
